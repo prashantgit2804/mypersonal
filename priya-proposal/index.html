@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Priya – The Love of My Life ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+
+    <!-- Background Audio (Hidden) -->
+    <!-- Using a royalty-free romantic track placeholder -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Control Button -->
+    <button id="musicBtn" class="music-btn fade-in">
+        <i class="fas fa-music"></i> Play Music
+    </button>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container"></div>
+
+    <!-- HERO SECTION -->
+    <section id="hero"
+        class="d-flex align-items-center justify-content-center text-center text-white position-relative">
+        <div class="overlay"></div>
+        <div class="content position-relative z-2">
+            <h1 class="display-3 fw-bold mb-4 typing-text" id="heroTitle"></h1>
+            <p class="lead mb-5 fade-in-delay">This page is not just a website… it’s my heart.</p>
+            <a href="#journey" class="btn btn-glow fade-in-delay-2 scroll-link">
+                Scroll Down <i class="fas fa-chevron-down ms-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- OUR JOURNEY SECTION -->
+    <section id="journey" class="py-5 section-bg">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Our Beautiful Journey 💕</h2>
+            <div class="timeline position-relative">
+                <!-- Timeline Items -->
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="content-box">
+                        <h3>The Day We Met</h3>
+                        <p>That moment when time stood still...</p>
+                        <i class="fas fa-calendar-alt icon-love"></i>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-aos="fade-left">
+                    <div class="content-box">
+                        <h3>Our First Smile</h3>
+                        <p>The spark that started it all.</p>
+                        <i class="fas fa-smile-beam icon-love"></i>
+                    </div>
+                </div>
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="content-box">
+                        <h3>Our First Fight</h3>
+                        <p>Every disagreement only brought us closer.</p>
+                        <i class="fas fa-angry icon-love"></i>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-aos="fade-left">
+                    <div class="content-box">
+                        <h3>Our Strongest Support</h3>
+                        <p>Through highs and lows, hand in hand.</p>
+                        <i class="fas fa-hands-helping icon-love"></i>
+                    </div>
+                </div>
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="content-box">
+                        <h3>Love That Grew</h3>
+                        <p>Every single day, I love you more.</p>
+                        <i class="fas fa-heartbeat icon-love"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SWEET MEMORIES GALLERY SECTION -->
+    <!-- <section id="memories" class="py-5 bg-light position-relative">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Sweet Memories 📸</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="100">
+                    <div class="memory-card">
+                        <img src="https://images.unsplash.com/photo-1522673607200-1645062cd95c?q=80&w=800&auto=format&fit=crop"
+                            alt="Memory 1">
+                        <div class="memory-overlay">
+                            <p>“In your eyes, I found my home.”</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="200">
+                    <div class="memory-card">
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop"
+                            alt="Memory 2">
+                        <div class="memory-overlay">
+                            <p>“Your laugh is my favorite song.”</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="300">
+                    <div class="memory-card">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800&auto=format&fit=crop"
+                            alt="Memory 3">
+                        <div class="memory-overlay">
+                            <p>“Holding your hand is everything.”</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="400">
+                    <div class="memory-card">
+                        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=800&auto=format&fit=crop"
+                            alt="Memory 4">
+                        <div class="memory-overlay">
+                            <p>“You complete my world.”</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- WHY I LOVE YOU SECTION -->
+    <section id="reasons" class="py-5">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Why You Are My Everything 💌</h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="love-card text-center">
+                        <div class="icon-box"><i class="fas fa-smile"></i></div>
+                        <h4>Your Smile</h4>
+                        <p>It brightens my darkest days.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="love-card text-center">
+                        <div class="icon-box"><i class="fas fa-heart"></i></div>
+                        <h4>Your Caring Nature</h4>
+                        <p>You have the purest heart.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="love-card text-center">
+                        <div class="icon-box"><i class="fas fa-fist-raised"></i></div>
+                        <h4>Your Strength</h4>
+                        <p>You inspire me to be better.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="love-card text-center">
+                        <div class="icon-box"><i class="fas fa-kiss-wink-heart"></i></div>
+                        <h4>Your Cute Anger</h4>
+                        <p>Even when you're mad, you're adorable.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="love-card text-center">
+                        <div class="icon-box"><i class="fas fa-hand-holding-heart"></i></div>
+                        <h4>Your Support</h4>
+                        <p>Always my biggest cheerleader.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="love-card text-center">
+                        <div class="icon-box"><i class="fas fa-infinity"></i></div>
+                        <h4>Understanding Me</h4>
+                        <p>You know me better than I know myself.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIAL MESSAGE SECTION -->
+    <section id="message"
+        class="d-flex align-items-center justify-content-center text-center text-white position-relative">
+        <div class="overlay-dark"></div>
+        <div class="container position-relative z-2" data-aos="fade-in" data-aos-duration="2000">
+            <h2 class="display-4 fw-bold message-text">“Priya, you are not just my girlfriend…<br>You are my peace, my
+                strength, my forever.”</h2>
+        </div>
+    </section>
+
+    <!-- HIDDEN SURPRISE SECTION (Initially Hidden) -->
+    <div id="hiddenSurprise" class="d-none text-center py-5 bg-white">
+        <div class="container" data-aos="fade-up">
+            <h3 class="text-danger">A Promise to You...</h3>
+            <p class="lead mt-3">“No matter what life brings, I promise to stand beside you, respect you, protect you
+                and love you forever.”</p>
+        </div>
+    </div>
+
+    <!-- FINAL PROPOSAL SECTION -->
+    <section id="proposal" class="d-flex align-items-center justify-content-center text-center position-relative">
+        <div class="container">
+            <h1 class="display-2 fw-bold mb-4 proposal-text" id="proposalQuestion"></h1>
+            <div class="mt-5 buttons-wrapper">
+                <button id="yesBtn" class="btn btn-yes btn-lg me-3"><i class="fas fa-heart me-2"></i> YES ❤️</button>
+                <button id="noBtn" class="btn btn-no btn-lg">NO 😜</button>
+            </div>
+        </div>
+        <!-- Floating Element trigger for surprise -->
+        <div class="surprise-trigger" onclick="toggleSurprise()" title="For You">
+            <i class="fas fa-gift"></i>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 text-center text-white">
+        <p class="mb-0">Made with endless love by Prashant ❤️</p>
+    </footer>
+
+    <!-- Canvas for Confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
